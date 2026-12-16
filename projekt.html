@@ -28,25 +28,26 @@
 <body>
 <header>
   <!-- F: tytuł projektu i Twoje imię i nazwisko -->
-  <h1>TU WPISZ TYTUŁ PROJEKTU</h1>
-  <p>Imię Nazwisko · projekt XX · Laboratorium rzeczywistości wirtualnej i rozszerzonej</p>
+  <h1>Scena Odkształceń</h1>
+  <p>Hubert Czuba · projekt 04 · Laboratorium rzeczywistości wirtualnej i rozszerzonej</p>
 </header>
+  <p><a href="projekt.html">Mój projekt</a></p>
 <main>
 
   <h2>Dane wariantu</h2>
   <!-- F: przepisz z pliku opis_XX.txt -->
   <table>
-    <tr><td>Układ (podparcie i obciążenie)</td><td>TU WPISZ</td></tr>
-    <tr><td>Wymiary L × B × H</td><td>TU WPISZ mm</td></tr>
-    <tr><td>Materiał</td><td>TU WPISZ</td></tr>
-    <tr><td>Obciążenie</td><td>F = TU WPISZ N</td></tr>
+    <tr><td>Układ (podparcie i obciążenie)</td><td>belka utwierdzona obustronnie, siła na środku rozpiętości</td></tr>
+    <tr><td>Wymiary L × B × H</td><td>L = 160 mm, B = 10 mm, H = 14 mm </td></tr>
+    <tr><td>Materiał</td><td>aluminium 6061</td></tr>
+    <tr><td>Obciążenie</td><td>F = 2000 N</td></tr>
   </table>
 
   <h2>Model 1 — naprężenia w scenie</h2>
   <!-- F: wpisz numer swojego projektu zamiast XX w ios-src -->
   <model-viewer
     src="projekt_scena.glb"
-    ios-src="projekt_XX.usdz"
+    ios-src="projekt_04.usdz"
     alt="Belka z mapą naprężeń von Misesa, utwierdzeniem i obciążeniem"
     ar
     ar-modes="scene-viewer quick-look webxr"
@@ -59,11 +60,11 @@
   </model-viewer>
 
   <!-- F: wpisz numer swojego projektu zamiast XX -->
-  <div class="legend"><img src="legenda_XX.png" alt="Legenda: skala kolorów naprężeń von Misesa"></div>
+  <div class="legend"><img src="legenda_04.png" alt="Legenda: skala kolorów naprężeń von Misesa"></div>
 
   <!-- F: dwa-trzy zdania własnymi słowami -->
-  <div class="info"><b>Przewidywanie:</b> TU WPISZ — gdzie spodziewałem(-am) się maksimum naprężeń i dlaczego.</div>
-  <div class="info"><b>Wynik:</b> TU WPISZ — gdzie jest maksimum według obliczeń i czy zgadza się z przewidywaniem.</div>
+  <div class="info"><b>Przewidywanie:</b> Max naprężeń spodziewałem się przy ścianach ponieważ to tam belka nie może się poruszyć</div>
+  <div class="info"><b>Wynik:</b> Max jest przy ścianach, tak zgadza się</div>
 
   <h2>Model 2 — animacja ugięcia (przemieszczenia ×TU WPISZ)</h2>
   <model-viewer
